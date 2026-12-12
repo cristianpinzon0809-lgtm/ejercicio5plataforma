@@ -35,5 +35,6 @@ abstract class persona {
     public function setcorreoElectronico($correoElectronico){
         $this->correoElectronico = $correoElectronico;
     }
+
     abstract public function getRol(): string;
-}
+    }

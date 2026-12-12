@@ -12,13 +12,13 @@ class Docente extends Persona
             $this->asignarMaterias[] = $materias;
         }
     }
-    public function agregarCalificaciones(estudiantes $estudiante, string $materias, array $notas): bool
+    public function agregarCalificaciones(estudiante $estudiante, string $materias, array $notas): bool
     {
         $numeroMaterias = !empty($this->asignarMaterias) ? implode (',', $this->asignarMaterias) : 'No tiene materias asignadas';
 
         return "Docente: " . $this->getNombre()
         ." | Documento:" . $this->getDocumento()
-        . " | Correo:" . $this->getCorreo()
+        . " | Correo:" . $this->getCorreoElectronico()
         . " | Materias Asignadas:" . $numeroMaterias;
     }
 }

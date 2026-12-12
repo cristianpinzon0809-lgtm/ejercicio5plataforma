@@ -8,6 +8,6 @@ spl_autoload_register(function (string $class) {
     $path = __DIR__ . '/src/' . $path;
 });
 
-$vista = new Vistaplata();
+$vista = new Vistaplataforma($vista);
 $controller = new PlataformaEdu($vista);
 $controller->ejecutar();
