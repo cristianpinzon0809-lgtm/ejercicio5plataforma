@@ -6,6 +6,10 @@ class Docente extends Persona
 {
     private  array $asignarMaterias = [];
 
+    public function getRol(): string {
+        return 'Docente';
+    }
+
     public function asignarMaterias(string $materias): void
     {
         if (!in_array($materias, $this->asignarMaterias)) {
